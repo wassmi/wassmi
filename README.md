@@ -13,7 +13,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Throughput-%2B490%25-00C853?style=for-the-badge&logo=fastly&logoColor=white" alt="LLM throughput optimization and high-performance serving" />
   <img src="https://img.shields.io/badge/Latency-%3C10ms-2979FF?style=for-the-badge&logo=sonicpad&logoColor=white" alt="Ultra-low-latency inference under 10ms" />
-  <img src="https://img.shields.io/badge/Validation-LTL_+_Z3-4B0082?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Formal methods for AI: LTL and Z3 theorem proving" />
+  <img src="https://img.shields.io/badge/Validation-Z3-4B0082?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Formal methods for AI: LTL and Z3 theorem proving" />
   <img src="https://img.shields.io/badge/Privacy-100%25_Local-000000?style=for-the-badge&logo=sync&logoColor=white" alt="Local-first private AI and on-device memory systems" />
 </p>
 
