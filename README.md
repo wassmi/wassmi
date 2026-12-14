@@ -1,110 +1,59 @@
-<!-- Animated Header: Type out your identity -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&size=30&duration=3000&pause=1000&color=00C8A0&center=true&vCenter=true&width=1000&lines=Neuro-Symbolic+Validator;LLM+Throughput+Optimizer;Digital+Twin+Architect;Building+a+World+Without+Disease" alt="AI validation, LLM optimization, and digital twin architecture" />
-</p>
+[Version française](README.fr.md)
 
-<!-- The Monolith Progress -->
-<p align="center">
-  <img src="https://img.shields.io/badge/The_Monolith-In_Progress-00C8A0?style=for-the-badge&logo=dependabot&logoColor=white" alt="Digital twin monolith project status" />
-  <img src="https://img.shields.io/badge/Disease-Historical_Concept-FF6F00?style=for-the-badge&logo=openai&logoColor=white" alt="Eliminating disease through biological simulation" />
-</p>
+# Wasmi Algasim — Bioinformatics consultant, Montreal
 
-<!-- Performance and Validation Badges -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Throughput-%2B490%25-00C853?style=for-the-badge&logo=fastly&logoColor=white" alt="LLM throughput optimization and high-performance serving" />
-  <img src="https://img.shields.io/badge/Latency-%3C10ms-2979FF?style=for-the-badge&logo=sonicpad&logoColor=white" alt="Ultra-low-latency inference under 10ms" />
-  <img src="https://img.shields.io/badge/Validation-Z3-4B0082?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Formal methods for AI: LTL and Z3 theorem proving" />
-  <img src="https://img.shields.io/badge/Privacy-100%25_Local-000000?style=for-the-badge&logo=sync&logoColor=white" alt="Local-first private AI and on-device memory systems" />
-</p>
+RNA-seq analysis, reproducible pipelines, defensible interpretation.
 
-## Wasmi Algasim
-**📍 Global | 🧠 Neuro-Symbolic Validator | ⚡️ LLM Serving Optimizer | 🔭 Digital Twin Architecture**
-Building deterministic validation layers, extreme-performance inference systems, and private local-first memory architectures.
+I take your sequencing data and return three things: an analysis report in plain language, publication-ready figures, and code that reruns the analysis exactly. Every decision is documented. Every limitation is stated. You know what your data support, and what they do not.
 
-**Current Work:**  
-- **LNT Sovereign (AI Validation — LTL + Z3):** https://github.com/wassmi/lnt-sovereign  
-- **SpecOps Serving (+490% LLM Throughput):** https://github.com/wassmi/spec-ops-serving  
-- **Nodimus Memory (100% Local AI Memory):** https://github.com/wassmi/nodimus-memory 
+Based in Montreal. Engagements in Quebec and remote, in English and French.
 
-I build deterministic **AI validation systems**, **high-throughput LLM serving engines**, and **local-first memory layers** designed for extreme performance and absolute privacy.  
-My work focuses on connecting **formal logic**, **speculative decoding**, and **biological simulation** to push AI toward reliable real-world deployment.
+## Services
 
----
+- **Bulk RNA-seq, count matrix to report.** Sample quality control, differential expression, functional enrichment, biological interpretation.
+- **Bulk RNA-seq, FASTQ to report.** Quantification, sequencing quality control, differential analysis and interpretation, in a single engagement.
+- **Reproducible pipelines.** Automation and documentation of your recurring analyses. The next dataset takes hours, not weeks, and the result does not depend on who runs the computation.
+- **Reanalysis and verification.** Independent review of an existing analysis before submission, publication or decision. The choices that matter are examined one by one: design, replicates, batch effects, thresholds.
+- **Mechanism Brief.** From a gene list, a short decision document that ranks candidate mechanisms and states what to pursue, what to drop, and what to watch. An offering under continuous validation; its scope and limitations are stated before any engagement.
 
-## 🚀 Shipping Now
+Fixed-price packages for defined engagements. Written quote before work begins. No work starts without an agreed scope.
 
-### **LNT Sovereign — Deterministic AI Validation Layer**
-Formal verification engine using **Linear Temporal Logic (LTL)** and **Z3 theorem proving** to eliminate contradictions in AI-generated intents.  
-Built for **FinTech**, **HealthTech**, and safety-critical agentic workflows.  
-Features sub-millisecond logic checks and fully auditable reasoning chains.  
-🔗 [Explore the codebase](https://github.com/wassmi/lnt-sovereign)
+## Selected work
 
----
+- [lnt-sovereign](https://github.com/wassmi/lnt-sovereign) — deterministic validation through temporal logic and theorem proving (Z3). Checks that block, not promises.
+- [spec-ops-serving](https://github.com/wassmi/spec-ops-serving) — inference and continuous integration pipeline with blocking quality thresholds. A result that does not pass the thresholds does not ship.
+- [nodimus-memory](https://github.com/wassmi/nodimus-memory) — local-first memory layer, no cloud dependency. Confidentiality by architecture, not by policy.
 
-### **SpecOps Serving — Extreme-Scale LLM Inference Engine**
-High-performance serving stack achieving **+490% throughput** using:
+Client work runs on a private pipeline. What is public here is the tooling and the methods.
 
-- dynamic batching  
-- speculative decoding  
-- kernel-level optimizations  
-- GPU/CPU hybrid parallelism  
+## Background
 
-Optimized for **70B+ models**, low-latency deployments, and production-grade MLOps environments.  
-🔗 [Explore the codebase](https://github.com/wassmi/spec-ops-serving)
+Graduate diploma in bioinformatics (DESS), UQAM. Bachelor's degree in biology. More than seven years in contract preclinical research, in immunology and molecular biology, including data quality control in a GLP setting.
 
----
+That is where the working method comes from: traced decisions, justified thresholds, limitations written down in black and white. A result is delivered only if it can be defended before a reviewer, a committee or an auditor.
 
-### **Nodimus Memory — Local-First AI Memory Architecture**
-A privacy-preserving, **100% on-device memory layer** built for LLMs.  
-Integrates with **Model Context Protocol (MCP)**, Gemini, Claude, and Cursor.  
-Designed for secure knowledge retrieval without cloud dependencies.  
-🔗 [Explore the codebase](https://github.com/wassmi/nodimus-memory)
+Earlier work in computational phylogenetics, including Bio-Linguistique, the application of evolutionary and biological speciation models to reconstructing Indo-European language trees.
 
----
+## Engineering and validation
 
-## 🧬 Legacy Work
+The engineering foundation behind the rigour of the analyses. Three systems built and maintained:
 
-### **Bio-Linguistique — Computational Phylogenetics for Language Evolution**
-Built a “phylogenetic time machine” using **evolutionary algorithms** to reconstruct Indo-European language trees.  
-Applies biological speciation models to linguistic divergence, mapping proto-language evolution across prehistoric Eurasia.  
-🔗 [Explore the codebase](https://github.com/wassmi/bio-linguistique)
+- **LNT Sovereign.** Formal verification engine in linear temporal logic, with theorem proving. It detects contradictions in generated reasoning chains and produces an auditable trace of every check.
+- **SpecOps Serving.** Serving stack for language models, dynamic batching and speculative decoding, deployed behind continuous integration with blocking thresholds.
+- **Nodimus Memory.** Fully local persistent memory, integrated with the Model Context Protocol. No data leaves the machine.
 
----
+The common thread: guardrails that execute, not intentions. The same principle applies to your analyses. A sample that fails quality control is excluded and documented. A threshold is justified, or it is not used.
 
-## 📡 Current Radar
+## Stack
 
-- Advancing **AI validation with formal methods** and logic-driven guardrails  
-- Pushing **sub-10ms inference latency** for enterprise-scale LLM clusters  
-- Developing **local-first, privacy-centric AI infrastructure**  
-- Building predictive **model drift and observability systems**  
+- **Bioinformatics** — DESeq2, edgeR, nf-core/rnaseq, Salmon, STAR, MultiQC, Bioconductor, functional enrichment (GSEA, ORA)
+- **Languages and tools** — R, Python, Bash, Docker, Git, GitHub Actions, Quarto, Snakemake
+- **Methods** — differential expression, experimental design and replicates, sequencing quality control, batch effects, gene-list interpretation
 
----
+## Working with me
 
-## 🧩 The Monolith — Human Biological Digital Twin
+Available for new analysis engagements. For a fast quote, prepare four items: the data type, count matrix or FASTQ; the number of samples and the design; the biological question; your deadline. Reply within two business days.
 
-Every system I build—validation, inference, memory, phylogenetics—is a component of a unified long-term architecture:
+Your data remain yours. Confidential work, non-disclosure agreement on request, no reuse, working copies deleted after delivery.
 
-A **complete human biological digital twin**.
-
-The goal is to combine:
-
-- deterministic AI validation  
-- extreme-performance inference  
-- persistent private memory  
-- biological system modeling  
-
-to simulate human biology in silicon.
-
-Imagine running millions of treatment simulations per second, testing drugs on digital replicas of your own cells, detecting disease years before symptoms emerge.
-
-This is the intersection of **AI reliability, high-performance computing, synthetic biology, and digital twin engineering**.
-
-**That is the monolith.**  
-One validated, optimized, private simulation at a time.
-
----
-
-## 🔗 Find Me
-
-**LinkedIn:** [Wasmi Algasim](https://www.linkedin.com/in/wasmi-algasim/)  
-**Availability:** Consulting, performance optimization, AI validation systems, and digital twin architecture collaborations.
+Montreal, Quebec.
