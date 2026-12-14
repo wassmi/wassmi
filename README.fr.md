@@ -1,8 +1,8 @@
 [English version](README.md)
 
-# Wasmi Algasim — Bioinformaticien consultant, Montréal
+# Wasmi Algasim : bioinformaticien consultant, Montréal
 
-Analyse RNA-seq, pipelines reproductibles, interprétation défendable.
+Bonjour, je suis Wasmi. Je suis bioinformaticien consultant à Montréal, spécialisé en analyse RNA-seq et en pipelines reproductibles, avec un parcours en recherche préclinique et en qualité des données BPL. J'aime comprendre comment tout fonctionne. La biologie, c'est simplement ce que j'aime comprendre le plus.
 
 Je prends vos données de séquençage et je vous remets trois choses : un rapport d'analyse en langage clair, des figures prêtes à publier, et le code qui permet de relancer l'analyse à l'identique. Chaque décision est documentée. Chaque limite est énoncée. Vous savez ce que vos données permettent de conclure, et ce qu'elles ne permettent pas.
 
@@ -20,9 +20,9 @@ Forfaits à prix fixe pour les mandats définis. Soumission écrite avant de com
 
 ## Travaux sélectionnés
 
-- [lnt-sovereign](https://github.com/wassmi/lnt-sovereign) — validation déterministe par logique temporelle et preuve par théorème (Z3). Des vérifications qui bloquent, pas des promesses.
-- [spec-ops-serving](https://github.com/wassmi/spec-ops-serving) — pipeline d'inférence et d'intégration continue avec seuils de qualité bloquants. Un résultat qui ne passe pas les seuils ne part pas.
-- [nodimus-memory](https://github.com/wassmi/nodimus-memory) — couche de mémoire local-first, sans dépendance au cloud. La confidentialité par architecture, pas par politique.
+- [lnt-sovereign](https://github.com/wassmi/lnt-sovereign) : validation déterministe par logique temporelle et preuve par théorème (Z3). Des vérifications qui bloquent, pas des promesses.
+- [spec-ops-serving](https://github.com/wassmi/spec-ops-serving) : pipeline d'inférence et d'intégration continue avec seuils de qualité bloquants. Un résultat qui ne passe pas les seuils ne part pas.
+- [nodimus-memory](https://github.com/wassmi/nodimus-memory) : couche de mémoire local-first, sans dépendance au cloud. La confidentialité par architecture, pas par politique.
 
 Le travail client se fait sur pipeline privé. Ce qui est public ici, ce sont les outils et les méthodes.
 
@@ -46,9 +46,9 @@ Le point commun : des garde-fous qui s'exécutent, pas des intentions. C'est le 
 
 ## Stack
 
-- **Bioinformatique** — DESeq2, edgeR, nf-core/rnaseq, Salmon, STAR, MultiQC, Bioconductor, enrichissement fonctionnel (GSEA, ORA)
-- **Langages et outils** — R, Python, Bash, Docker, Git, GitHub Actions, Quarto, Snakemake
-- **Méthodes** — expression différentielle, design expérimental et réplicats, contrôle qualité de séquençage, effets de lot, interprétation de listes de gènes
+- **Bioinformatique** : DESeq2, edgeR, nf-core/rnaseq, Salmon, STAR, MultiQC, Bioconductor, enrichissement fonctionnel (GSEA, ORA)
+- **Langages et outils** : R, Python, Bash, Docker, Git, GitHub Actions, Quarto, Snakemake
+- **Méthodes** : expression différentielle, design expérimental et réplicats, contrôle qualité de séquençage, effets de lot, interprétation de listes de gènes
 
 ## Travailler avec moi
 

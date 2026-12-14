@@ -1,8 +1,8 @@
 [Version française](README.fr.md)
 
-# Wasmi Algasim — Bioinformatics consultant, Montreal
+# Wasmi Algasim: Bioinformatics consultant, Montreal
 
-RNA-seq analysis, reproducible pipelines, defensible interpretation.
+Hi, I'm Wasmi. I'm a bioinformatics consultant in Montreal, specializing in RNA-seq analysis and reproducible pipeline building, with a background in preclinical research and GLP data quality. I like understanding how everything works. Biology is simply the thing I like understanding most.
 
 I take your sequencing data and return three things: an analysis report in plain language, publication-ready figures, and code that reruns the analysis exactly. Every decision is documented. Every limitation is stated. You know what your data support, and what they do not.
 
@@ -20,9 +20,9 @@ Fixed-price packages for defined engagements. Written quote before work begins. 
 
 ## Selected work
 
-- [lnt-sovereign](https://github.com/wassmi/lnt-sovereign) — deterministic validation through temporal logic and theorem proving (Z3). Checks that block, not promises.
-- [spec-ops-serving](https://github.com/wassmi/spec-ops-serving) — inference and continuous integration pipeline with blocking quality thresholds. A result that does not pass the thresholds does not ship.
-- [nodimus-memory](https://github.com/wassmi/nodimus-memory) — local-first memory layer, no cloud dependency. Confidentiality by architecture, not by policy.
+- [lnt-sovereign](https://github.com/wassmi/lnt-sovereign): deterministic validation through temporal logic and theorem proving (Z3). Checks that block, not promises.
+- [spec-ops-serving](https://github.com/wassmi/spec-ops-serving): inference and continuous integration pipeline with blocking quality thresholds. A result that does not pass the thresholds does not ship.
+- [nodimus-memory](https://github.com/wassmi/nodimus-memory): local-first memory layer, no cloud dependency. Confidentiality by architecture, not by policy.
 
 Client work runs on a private pipeline. What is public here is the tooling and the methods.
 
@@ -46,9 +46,9 @@ The common thread: guardrails that execute, not intentions. The same principle a
 
 ## Stack
 
-- **Bioinformatics** — DESeq2, edgeR, nf-core/rnaseq, Salmon, STAR, MultiQC, Bioconductor, functional enrichment (GSEA, ORA)
-- **Languages and tools** — R, Python, Bash, Docker, Git, GitHub Actions, Quarto, Snakemake
-- **Methods** — differential expression, experimental design and replicates, sequencing quality control, batch effects, gene-list interpretation
+- **Bioinformatics**: DESeq2, edgeR, nf-core/rnaseq, Salmon, STAR, MultiQC, Bioconductor, functional enrichment (GSEA, ORA)
+- **Languages and tools**: R, Python, Bash, Docker, Git, GitHub Actions, Quarto, Snakemake
+- **Methods**: differential expression, experimental design and replicates, sequencing quality control, batch effects, gene-list interpretation
 
 ## Working with me
 
