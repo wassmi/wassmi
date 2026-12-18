@@ -2,12 +2,21 @@
 
 # Wasmi Algasim
 
-Consultant en bioinformatique à Montréal. J’aide les équipes de recherche à décider ce que leurs données d’expression génique peuvent vraiment soutenir, avant d’engager le prochain budget.
+**Consultant en bioinformatique à Montréal · Fondateur de WasmiGen Analytics**
 
-J’ai fondé WasmiGen Analytics pour les équipes qui ont déjà des données, un design à vérifier ou un résultat à défendre. Le travail est dry-lab seulement : revue de design avant séquençage, audit indépendant et second avis, analyse adaptée, interprétation biologique, et Decision Briefs qui écrivent le verdict, le niveau de preuve et la prochaine décision.
+J’aide les équipes de recherche à déterminer ce que leurs données d’expression génique peuvent vraiment soutenir, avant d’engager le prochain budget. Un pipeline propre peut quand même mener à une conclusion fragile lorsque le design est confondu, que les réplicats sont trop peu nombreux ou que la biologie est interprétée trop fortement.
 
-Comment je travaille : valider le design d’abord, produire une analyse reproductible, interpréter la biologie en langage scientifique clair, indiquer le niveau de preuve de chaque conclusion, et terminer par une décision que l’équipe peut défendre.
+### Ce que je fais
 
-Formation : DESS en bioinformatique, 2e cycle, UQAM. BSc biologie, UQAM. Expérience en contrôle qualité GLP.
+- **Design avant la dépense :** revoir le design avant le séquençage, pendant que les changements coûtent encore peu.
+- **Audit et analyse indépendante :** vérifier une analyse existante, donner un second avis ou en produire une adaptée à la question.
+- **Decision Brief :** écrire le verdict, les preuves qui le soutiennent et la prochaine décision.
+- **Publication et financement :** préparer des réponses aux reviewers et du contenu de subvention défendables ligne par ligne.
 
-Commencer ici : les repos épinglés montrent le travail technique. Pour un projet, contactez-moi sur [LinkedIn](https://www.linkedin.com/in/wasmi-algasim) pour une validation décisionnelle gratuite.
+### Comment je travaille
+
+Je commence par le design, pas par les graphiques. Ensuite, je rends l’analyse reproductible, j’explique la biologie en langage scientifique clair et j’indique la force des preuves derrière chaque conclusion. Un autre scientifique doit pouvoir suivre le code, les hypothèses et le raisonnement.
+
+**Formation :** DESS en bioinformatique (2e cycle), UQAM · BSc en biologie, UQAM · expérience en contrôle qualité GLP
+
+Pour un projet, contactez-moi sur [LinkedIn](https://www.linkedin.com/in/wasmi-algasim) pour une validation décisionnelle gratuite.
