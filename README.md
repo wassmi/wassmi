@@ -2,58 +2,43 @@
 
 # Wasmi Algasim: Bioinformatics consultant, Montreal
 
-Hi, I'm Wasmi. I'm a bioinformatics consultant in Montreal, specializing in RNA-seq analysis and reproducible pipeline building, with a background in preclinical research and GLP data quality. I like understanding how everything works. Biology is simply the thing I like understanding most.
+I founded WasmiGen Analytics in Montreal to help research teams turn gene-expression data into clear, defensible decisions. The work combines experimental-design judgment, reproducible analysis and written scientific interpretation, in French and English.
 
-I take your sequencing data and return three things: an analysis report in plain language, publication-ready figures, and code that reruns the analysis exactly. Every decision is documented. Every limitation is stated. You know what your data support, and what they do not.
+Every engagement starts by checking whether the data, design and question can support the decision ahead. The result is a clear action plan, conclusions matched to the strength of the evidence, and code and methods that can be reviewed and rerun.
 
-Based in Montreal. Engagements in Quebec and remote, in English and French.
+## How WasmiGen works
 
-## Services
+1. **Design before spending.** A free, clearly scoped decision validation reviews the question, files, metadata, replicates and batch structure, then recommends the right next step and a fixed written quote.
+2. **Independent audit and analysis.** Robustness audits, scientific second opinions, analysis adapted to the validated question, and written biological interpretation.
+3. **Decision Brief.** After validation and an audit, second opinion or adapted analysis, a concise signed brief presents the decision verdict, the evidence behind it, a defensible mechanism when the data support one, and the next decision.
+4. **Publication and funding.** Support for reviewer responses and grant applications, grounded in the design, analysis and evidence already documented.
 
-- **Bulk RNA-seq, count matrix to report.** Sample quality control, differential expression, functional enrichment, biological interpretation.
-- **Bulk RNA-seq, FASTQ to report.** Quantification, sequencing quality control, differential analysis and interpretation, in a single engagement.
-- **Reproducible pipelines.** Automation and documentation of your recurring analyses. The next dataset takes hours, not weeks, and the result does not depend on who runs the computation.
-- **Reanalysis and verification.** Independent review of an existing analysis before submission, publication or decision. The choices that matter are examined one by one: design, replicates, batch effects, thresholds.
-- **Mechanism Brief.** From a gene list, a short decision document that ranks candidate mechanisms and states what to pursue, what to drop, and what to watch. An offering under continuous validation; its scope and limitations are stated before any engagement.
-
-Fixed-price packages for defined engagements. Written quote before work begins. No work starts without an agreed scope.
-
-## Selected work
-
-- [lnt-sovereign](https://github.com/wassmi/lnt-sovereign): deterministic validation through temporal logic and theorem proving (Z3). Checks that block, not promises.
-- [spec-ops-serving](https://github.com/wassmi/spec-ops-serving): inference and continuous integration pipeline with blocking quality thresholds. A result that does not pass the thresholds does not ship.
-- [nodimus-memory](https://github.com/wassmi/nodimus-memory): local-first memory layer, no cloud dependency. Confidentiality by architecture, not by policy.
-
-Client work runs on a private pipeline. What is public here is the tooling and the methods.
+Focused modules are also available for public-data mining, short team training and hourly consultation. WasmiGen is a dry-lab practice: client sequencing platforms generate the data, and WasmiGen provides the independent analysis and judgment.
 
 ## Background
 
-Graduate diploma in bioinformatics (DESS), UQAM. Bachelor's degree in biology. More than seven years in contract preclinical research, in immunology and molecular biology, including data quality control in a GLP setting.
+Graduate diploma in bioinformatics (DESS, second cycle), UQAM, and a bachelor's degree in biology. My background includes molecular biology, immunology and GLP data-quality review in preclinical research. That experience shapes the WasmiGen standard: traced decisions, justified thresholds, reproducible methods and conclusions written at the level the evidence supports.
 
-That is where the working method comes from: traced decisions, justified thresholds, limitations written down in black and white. A result is delivered only if it can be defended before a reviewer, a committee or an auditor.
+Earlier work in computational phylogenetics includes Bio-Linguistique, applying evolutionary and biological speciation models to Indo-European language trees.
 
-Earlier work in computational phylogenetics, including Bio-Linguistique, the application of evolutionary and biological speciation models to reconstructing Indo-European language trees.
+## Selected engineering work
 
-## Engineering and validation
+- [lnt-sovereign](https://github.com/wassmi/lnt-sovereign): deterministic validation through temporal logic and theorem proving (Z3).
+- [spec-ops-serving](https://github.com/wassmi/spec-ops-serving): inference and continuous-integration pipeline with blocking quality thresholds.
+- [nodimus-memory](https://github.com/wassmi/nodimus-memory): local-first memory layer with no cloud dependency.
 
-The engineering foundation behind the rigour of the analyses. Three systems built and maintained:
-
-- **LNT Sovereign.** Formal verification engine in linear temporal logic, with theorem proving. It detects contradictions in generated reasoning chains and produces an auditable trace of every check.
-- **SpecOps Serving.** Serving stack for language models, dynamic batching and speculative decoding, deployed behind continuous integration with blocking thresholds.
-- **Nodimus Memory.** Fully local persistent memory, integrated with the Model Context Protocol. No data leaves the machine.
-
-The common thread: guardrails that execute, not intentions. The same principle applies to your analyses. A sample that fails quality control is excluded and documented. A threshold is justified, or it is not used.
+Client work remains private. Public repositories show methods and tooling, never client data.
 
 ## Stack
 
-- **Bioinformatics**: DESeq2, edgeR, nf-core/rnaseq, Salmon, STAR, MultiQC, Bioconductor, functional enrichment (GSEA, ORA)
-- **Languages and tools**: R, Python, Bash, Docker, Git, GitHub Actions, Quarto, Snakemake
-- **Methods**: differential expression, experimental design and replicates, sequencing quality control, batch effects, gene-list interpretation
+- **Bioinformatics:** DESeq2, edgeR, nf-core/rnaseq, Salmon, STAR, MultiQC, Bioconductor, GSEA and ORA
+- **Languages and tools:** R, Python, Bash, Docker, Git, GitHub Actions, Quarto, Snakemake
+- **Methods:** experimental design and replicates, sequencing quality control, batch structure, differential expression, biological interpretation and robustness checks
 
-## Working with me
+## Working with WasmiGen
 
-Available for new analysis engagements. For a fast quote, prepare four items: the data type, count matrix or FASTQ; the number of samples and the design; the biological question; your deadline. Reply within two business days.
+A useful first message includes the data type, the number of independent biological replicates, the design, the biological question and the decision or deadline ahead. The first exchange uses anonymized information; confidential data follow only after the appropriate written agreement.
 
-Your data remain yours. Confidential work, non-disclosure agreement on request, no reuse, working copies deleted after delivery.
+Your data remain yours. Confidential work, a non-disclosure agreement on request, no reuse, and working copies deleted after delivery.
 
 Montreal, Quebec.
