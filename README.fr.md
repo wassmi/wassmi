@@ -1,44 +1,13 @@
 [English version](README.md)
 
-# Wasmi Algasim : bioinformaticien consultant, Montréal
+# Wasmi Algasim
 
-J'ai fondé WasmiGen Analytics à Montréal pour aider les équipes de recherche à transformer leurs données d'expression génique en décisions claires et défendables. Le travail combine jugement sur le design expérimental, analyse reproductible et interprétation scientifique écrite, en français et en anglais.
+Consultant en bioinformatique à Montréal. J’aide les équipes de recherche à décider ce que leurs données d’expression génique peuvent vraiment soutenir, avant d’engager le prochain budget.
 
-Chaque mandat commence par vérifier si les données, le design et la question peuvent soutenir la décision à venir. Le résultat est un plan d'action clair, des conclusions à la hauteur des preuves, ainsi que du code et des méthodes qui peuvent être revus et relancés.
+J’ai fondé WasmiGen Analytics pour les équipes qui ont déjà des données, un design à vérifier ou un résultat à défendre. Le travail est dry-lab seulement : revue de design avant séquençage, audit indépendant et second avis, analyse adaptée, interprétation biologique, et Decision Briefs qui écrivent le verdict, le niveau de preuve et la prochaine décision.
 
-## Comment WasmiGen travaille
+Comment je travaille : valider le design d’abord, produire une analyse reproductible, interpréter la biologie en langage scientifique clair, indiquer le niveau de preuve de chaque conclusion, et terminer par une décision que l’équipe peut défendre.
 
-1. **Design avant la dépense.** Une validation décisionnelle gratuite, au périmètre clair, examine la question, les fichiers, les métadonnées, les réplicats et la structure des lots, puis recommande la prochaine étape et un devis fixe écrit.
-2. **Audit et analyse indépendante.** Audits de robustesse, seconds avis scientifiques, analyse adaptée à la question validée et interprétation biologique écrite.
-3. **Decision Brief.** Après la validation et un audit, un second avis ou une analyse adaptée, un brief signé et concis présente le verdict décisionnel, les preuves qui le soutiennent, un mécanisme défendable lorsque les données le soutiennent, et la prochaine décision.
-4. **Publication et financement.** Soutien aux réponses aux reviewers et aux demandes de subvention, appuyé sur le design, l'analyse et les preuves déjà documentés.
+Formation : DESS en bioinformatique, 2e cycle, UQAM. BSc biologie, UQAM. Expérience en contrôle qualité GLP.
 
-Des modules ciblés sont aussi offerts pour le minage de données publiques, la formation courte pour équipe et la consultation horaire. WasmiGen est une pratique dry-lab : la plateforme de séquençage du client génère les données, et WasmiGen apporte l'analyse indépendante et le jugement.
-
-## Parcours
-
-DESS en bioinformatique (2e cycle), UQAM, et baccalauréat en biologie. Mon parcours comprend la biologie moléculaire, l'immunologie et le contrôle qualité des données BPL/GLP en recherche préclinique. Cette expérience définit le standard WasmiGen : décisions tracées, seuils justifiés, méthodes reproductibles et conclusions écrites au niveau que les preuves soutiennent.
-
-Travaux antérieurs en phylogénétique computationnelle, dont Bio-Linguistique, l'application de modèles d'évolution et de spéciation biologique à la reconstruction des arbres de langues indo-européennes.
-
-## Travaux d'ingénierie sélectionnés
-
-- [lnt-sovereign](https://github.com/wassmi/lnt-sovereign) : validation déterministe par logique temporelle et preuve par théorème (Z3).
-- [spec-ops-serving](https://github.com/wassmi/spec-ops-serving) : pipeline d'inférence et d'intégration continue avec seuils de qualité bloquants.
-- [nodimus-memory](https://github.com/wassmi/nodimus-memory) : couche de mémoire local-first, sans dépendance au cloud.
-
-Le travail client reste privé. Les dépôts publics montrent les méthodes et les outils, jamais les données client.
-
-## Stack
-
-- **Bioinformatique :** DESeq2, edgeR, nf-core/rnaseq, Salmon, STAR, MultiQC, Bioconductor, GSEA et ORA
-- **Langages et outils :** R, Python, Bash, Docker, Git, GitHub Actions, Quarto, Snakemake
-- **Méthodes :** design expérimental et réplicats, contrôle qualité de séquençage, structure des lots, expression différentielle, interprétation biologique et vérifications de robustesse
-
-## Travailler avec WasmiGen
-
-Un premier message utile comprend le type de données, le nombre de réplicats biologiques indépendants, le design, la question biologique et la décision ou l'échéance à venir. Le premier échange utilise des informations anonymisées; les données confidentielles suivent seulement après l'entente écrite appropriée.
-
-Vos données restent les vôtres. Travail confidentiel, accord de confidentialité sur demande, aucune réutilisation et suppression des copies de travail après livraison.
-
-Montréal, Québec.
+Commencer ici : les repos épinglés montrent le travail technique. Pour un projet, contactez-moi sur [LinkedIn](https://www.linkedin.com/in/wasmi-algasim) pour une validation décisionnelle gratuite.
