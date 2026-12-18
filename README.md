@@ -19,4 +19,4 @@ I start with the design, not the plots. Then I make the analysis reproducible, e
 
 **Background:** DESS in Bioinformatics (2nd cycle), UQAM · BSc in Biology, UQAM · GLP quality-control experience · [ORCID](https://orcid.org/0009-0006-7581-4799)
 
-For a project, contact me on [LinkedIn](https://www.linkedin.com/in/wasmi-algasim) for a free decision validation.
+For a project, contact me on [LinkedIn](https://www.linkedin.com/in/wasmi-algasim) or at [wasmi@wasmigen.com](mailto:wasmi@wasmigen.com) for a free decision validation.
