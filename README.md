@@ -17,6 +17,6 @@ I help research teams work out what their gene-expression data can actually supp
 
 I start with the design, not the plots. Then I make the analysis reproducible, explain the biology in clear scientific language, and state how strong the evidence is for each conclusion. Another scientist should be able to follow the code, the assumptions, and the reasoning.
 
-**Background:** DESS in Bioinformatics (2nd cycle), UQAM · BSc in Biology, UQAM · GLP quality-control experience
+**Background:** DESS in Bioinformatics (2nd cycle), UQAM · BSc in Biology, UQAM · GLP quality-control experience · [ORCID](https://orcid.org/0009-0006-7581-4799)
 
 For a project, contact me on [LinkedIn](https://www.linkedin.com/in/wasmi-algasim) for a free decision validation.
